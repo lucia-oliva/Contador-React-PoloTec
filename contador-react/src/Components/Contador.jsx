@@ -17,9 +17,9 @@ const Counter = ({ title }) => {
     <div className="container">
       <h1>{title.toUpperCase()}</h1>
       <div className="counter-buttons">
-        <button onClick={() => handleCount("+")}>+</button>
+        <button onClick={() => handleCount("+")}>Sumar</button>
         <p>{count}</p>
-        <button onClick={() => handleCount("-")}>-</button>
+        <button onClick={() => handleCount("-")}>Restar</button>
       </div>
     </div>
   );
